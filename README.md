@@ -1,4 +1,6 @@
-<img src="assets/readme-cover.svg" alt="Виртуальный шлагбаум — Arduino, датчики и журнал измерений" width="100%">
+![Шлагбаум — Датчики, управление и журнал событий в Wokwi](assets/portfolio.svg)
+
+[Профиль](https://github.com/ggrrrt5543)　 /　 [Портфолио](https://ggrrrt5543.github.io/ggrrrt5543/)　 /　 [Обсудить проект](https://github.com/ggrrrt5543/kursovoy15/issues)
 
 # Вариант №15 — Шлагбаум
 
